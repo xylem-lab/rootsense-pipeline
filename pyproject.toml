@@ -1,0 +1,36 @@
+[project]
+name = "ism-pp"
+version = "0.1.0"
+description = "RootSense In-Situ Soil Moisture Processing Pipeline: standardizes station records and compares them with satellite soil moisture."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Adebowale Daniel Adebayo" }]
+keywords = ["soil moisture", "in situ", "SMAP", "Sentinel-1", "NISAR", "validation"]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "pyproj>=3.6",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[project.scripts]
+ism-pp = "ism_pp.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ism_pp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"

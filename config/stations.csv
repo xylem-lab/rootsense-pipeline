@@ -1,0 +1,10 @@
+site_id,station_id,probe_serial,logger_serial,latitude,longitude,depth_cm,orientation
+ken-mky-eboss,A,22226358,22225698,-0.8596,37.22664,5,horizontal,
+ken-mky-eboss,B,22226361,22225698,-0.86048,37.22535,5,horizontal
+ken-mky-eboss,C,22226360,22225698,-0.85924,37.22532,5,horizontal
+tzn-morogoro-sugeco,A,22226354,22225697,-6.835506,37.643242,5,horizontal
+tzn-morogoro-sugeco,B,22226359,22225697,-6.836517,37.644108,5,horizontal
+tzn-morogoro-sugeco,C,22226362,22225697,-6.835889,37.645047,5,horizontal
+uga-moroto-rupa,A,22226355,22225696,2.565899,34.67399,5,horizontal
+uga-moroto-rupa,B,22226356,22225696,2.565042,34.673566,5,horizontal
+uga-moroto-rupa,C,22226357,22225696,2.565719,34.672409,5,horizontal

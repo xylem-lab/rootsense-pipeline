@@ -1,0 +1,2 @@
+site_id,station_id,event_type,start_utc,end_utc,description,source
+uga-moroto-rupa,,installation_check,2025-07-30T18:55:00Z,2025-07-30T19:10:00Z,"Four timestamps recorded during the installation check. They precede continuous logging, which starts at 2025-08-09T10:45:00Z, and should be excluded from analysis.",station export

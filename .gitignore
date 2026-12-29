@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Data and results stay out of the repository
+data/
+docs/
+outputs/
+*.h5
+*.nc
+*.nc4
+*.tif
+*.zip
+
+# OS and editors
+.DS_Store
+.vscode/
+
+# Earthdata credentials
+.netrc
